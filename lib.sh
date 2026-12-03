@@ -77,7 +77,8 @@ cleanup() {
   step "cleanup"
   for name in "${SANDBOXES[@]}"; do cli sandbox delete "$name" >/dev/null 2>&1 || true; done
   for pid in "${PIDS[@]}"; do pkill -P "$pid" 2>/dev/null || true; kill "$pid" 2>/dev/null || true; done
-  wait 2>/dev/null || true
+  # Only the services: a bare `wait` would also wait out finish()'s sleep.
+  [[ ${#PIDS[@]} -gt 0 ]] && { wait "${PIDS[@]}" 2>/dev/null || true; }
   [[ ${#CONTAINERS[@]} -gt 0 ]] && docker rm -f "${CONTAINERS[@]}" >/dev/null 2>&1
   for net in "${NETWORKS[@]}"; do docker network rm "$net" >/dev/null 2>&1 || true; done
   echo "logs kept in $RUN/logs"

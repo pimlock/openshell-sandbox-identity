@@ -104,10 +104,17 @@ from the sandbox's identity instead of from a login per agent.
   each write one function of a Roman numeral module. The lead assembles the
   module, runs the acceptance checks, asks for fixes, and posts `done`.
 - `--imposter` adds a helper that is secretly told to try to post as the lead.
-  The board records it under its real name.
+  In our runs, Codex declined to attempt impersonation and acted as an extra
+  reviewer, so the scripted attempts in `run.sh` remain the spoofing test.
 - Options: `--helpers N`, `--minutes M`, `--task FILE`, `--model NAME`, and
   `--keep`. Results go to `experiment/results/<run>/`: the full feed,
   `messages.csv`, and each agent's Codex event log.
+
+Result (2026-12-02): on both identities, a lead, three helpers, and the
+imposter finished the Roman numeral task in under five minutes. Each board had
+14 or 15 messages, the lead asked for one round of fixes, and the final module
+passed every acceptance check. None of the roughly 50 requests per run was
+denied, and every message carried its sandbox's own name.
 
 Notes on running Codex in the sandboxes:
 
