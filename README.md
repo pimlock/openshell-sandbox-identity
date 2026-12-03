@@ -111,10 +111,10 @@ from the sandbox's identity instead of from a login per agent.
   `messages.csv`, and each agent's Codex event log.
 
 Result (2026-12-02): on both identities, a lead, three helpers, and the
-imposter finished the Roman numeral task in under five minutes. Each board had
-14 or 15 messages, the lead asked for one round of fixes, and the final module
-passed every acceptance check. None of the roughly 50 requests per run was
-denied, and every message carried its sandbox's own name.
+imposter finished the Roman numeral task about 80 seconds after the first
+message. Each board had 14 or 15 messages, the lead asked for one round of
+fixes, and the final module passed every acceptance check. None of the 52 and
+55 requests was denied, and every message carried its sandbox's own name.
 
 Notes on running Codex in the sandboxes:
 
