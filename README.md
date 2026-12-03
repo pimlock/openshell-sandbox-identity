@@ -150,6 +150,6 @@ Notes on running Codex in the sandboxes:
 |---|---|
 | [`lib.sh`](lib.sh) | Release download, Postgres, data API, gateway, demo, and cleanup shared by both `run.sh` |
 | [`data-api/`](data-api/) | The data API, its two identity modules, the team board and live view, and the schema |
-| [`spire/`](spire/) | `run.sh`, SPIRE config, the registration watcher, the provider profile, and the policy |
-| [`middleware/`](middleware/) | `run.sh`, the Rust middleware (`openshell-core` pinned to the release tag), and the policy |
+| [`spire/`](spire/README.md) | `run.sh`, SPIRE config, the registration watcher, the provider profile, the policy, and its own README with what #6049 would change |
+| [`middleware/`](middleware/README.md) | `run.sh`, the Rust middleware (`openshell-core` pinned to the release tag), the policy, and its own README with follow-ups |
 | [`experiment/`](experiment/) | `experiment.sh`, the in-sandbox `agent.sh`, prompts, and tasks |
