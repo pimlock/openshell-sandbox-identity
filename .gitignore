@@ -1,0 +1,5 @@
+.openshell/
+.run/
+target/
+.codex-release/
+experiment/results/
